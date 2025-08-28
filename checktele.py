@@ -73,7 +73,7 @@ def gen_user(choice):
         username = "".join(f)
     elif choice == "سداسي4":
          c = random.choices(e)
-        d = random.choices(e)
+         d = random.choices(e)
         f = [c[0], d[0], d[0], d[0], c[0], c[0]]
         random.shuffle(f)
         username = "".join(f)
